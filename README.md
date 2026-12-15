@@ -109,4 +109,4 @@ PortfolioController는 생성자를 통해 ProjectRepository, SearchCriteria 및
 - Chapter 03: Object Collaboration and Class Relationships
 - Chapter 04: Inheritance and Dynamic Binding
 - 기존 포트폴리오: https://cristiano85-dot.github.io/hunhui5150.github.io/
-- OpenAI ChatGPT: 객체지향 설계, JavaScript 구현, 테스트 코드 및 보고서 작성 보조에 활용.
+- OpenAI ChatGPT: 객체지향 설계, JavaScript 구현에 활용.
