@@ -22,13 +22,13 @@
 
 기존 홈페이지는 프로젝트 정보를 정적으로 표시하며, 검색 및 필터 기능을 제공하지 않았다.
 
-![Before](screenshots/before.jpeg)
+<img src="screenshots/before.jpeg" alt="Before" width="500">
 
 ### After
 
 개선된 홈페이지에서는 사용자가 검색어, 기술 태그, 진행 상태 및 정렬 조건을 설정하여 원하는 프로젝트를 확인할 수 있고, 초기화를 통해 검색, 선택된 태그, 정렬 조건을 원상태로 돌릴 수 있다.
 
-![After](screenshots/after.jpeg)
+<img src="screenshots/after.jpeg" alt="After" width="500">
 
 ## 3. 객체지향 설계 및 클래스별 책임
 
@@ -103,19 +103,19 @@ PortfolioController는 생성자를 통해 ProjectRepository, SearchCriteria 및
 
 **검색 기능**
 
-![Search](screenshots/search.png)
+<img src="screenshots/search.png" alt="Search" width="500">
 
 **다중 태그 필터**
 
-![Filter](screenshots/filter.png)
+<img src="screenshots/filter.png" alt="Filter" width="500">
 
 **정렬 기능**
 
-![Sort](screenshots/sort.png)
+<img src="screenshots/sort.png" alt="Sort" width="500">
 
 **검색 결과가 없는 경우**
 
-![Empty](screenshots/emtpy.png)
+<img src="screenshots/emtpy.png" alt="Empty" width="500">
 
 ### 5.2 객체지향 설계 검증 테스트
 
@@ -129,23 +129,23 @@ PortfolioController는 생성자를 통해 ProjectRepository, SearchCriteria 및
 
 **Invariant**
 
-![Invariant](screenshots/invariant.png)
+<img src="screenshots/invariant.png" alt="Invariant" width="500">
 
 **Failure Atomicity**
 
-![Failure Atomicity](screenshots/failureAtomicity.png)
+<img src="screenshots/failureAtomicity.png" alt="Failure Atomicity" width="500">
 
 **Defensive Copy**
 
-![Defensive Copy](screenshots/defensiveCopy.png)
+<img src="screenshots/defensiveCopy.png" alt="Defensive Copy" width="500">
 
 **Duplicate Project**
 
-![Duplicate](screenshots/duplicate.png)
+<img src="screenshots/duplicate.png" alt="Duplicate" width="500">
 
 **Original Data Protection**
 
-![Original Data](screenshots/originalData.png)
+<img src="screenshots/originalData.png" alt="Original Data" width="500">
 
 ## 6. 설계 선택 및 대안
 
