@@ -14,9 +14,8 @@
 
 ## 2. 개선 전후 비교
 
-| Before | After |
-| :---: | :---: |
-| <img src="screenshots/before.jpeg" width="300"> | <img src="screenshots/after.jpeg" width="300"> |
+- [개선 전 홈페이지 (Before)](screenshots/before.jpeg)
+- [개선 후 홈페이지 (After)](screenshots/after.jpeg)
 
 개선된 홈페이지에서는 사용자가 검색어, 기술 태그, 진행 상태 및 정렬 조건을 설정하여 원하는 프로젝트를 확인할 수 있으며, 초기화 기능을 통해 모든 검색 및 필터 조건을 해제하고 전체 프로젝트를 다시 확인할 수 있다.
 
